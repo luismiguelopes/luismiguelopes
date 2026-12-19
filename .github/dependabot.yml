@@ -20,7 +20,7 @@ updates:
           - "react-dom"
           - "@types/react"
           - "@types/react-dom"
-          - "react-router-dom"
+          - "react-router"
         update-types:
           - minor
           - patch
